@@ -1,10 +1,10 @@
 export const designItems = [
-  { title: 'Classic Upright', type: 'Traditional', image: 'https://static.wixstatic.com/media/b243ab_7e78cb8a20fa47d087654f87b95d3232~mv2.gif/v1/fill/w_426,h_424,q_90,enc_avif,quality_auto/b243ab_7e78cb8a20fa47d087654f87b95d3232~mv2.gif', description: 'A timeless profile with room for a meaningful inscription.' },
-  { title: 'Heart Memorial', type: 'Personalized', image: 'https://static.wixstatic.com/media/b243ab_14c68462839246d6a9072b9931f79f55~mv2.gif/v1/fit/w_504,h_360,q_90,enc_avif,quality_auto/b243ab_14c68462839246d6a9072b9931f79f55~mv2.gif', description: 'A graceful shape created to reflect a life and a lasting bond.' },
-  { title: 'Family Monument', type: 'Companion', image: 'https://static.wixstatic.com/media/b243ab_de2a727d3a2b48e99dcf6b48250cc2d8~mv2.gif/v1/fit/w_360,h_503,q_90,enc_avif,quality_auto/b243ab_de2a727d3a2b48e99dcf6b48250cc2d8~mv2.gif', description: 'Thoughtful space for two or more family members.' },
-  { title: 'Garden Marker', type: 'Marker', image: 'https://static.wixstatic.com/media/b243ab_f8a093d77f124b37b6fa1585a01cbfe0~mv2.gif/v1/fit/w_504,h_360,q_90,enc_avif,quality_auto/b243ab_f8a093d77f124b37b6fa1585a01cbfe0~mv2.gif', description: 'Understated markers designed to sit naturally in their setting.' },
-  { title: 'Custom Cross', type: 'Religious', image: 'https://static.wixstatic.com/media/b243ab_2491b583c7b346c6a6eec543d3b66ec8~mv2.jpeg/v1/fit/w_1790,h_1164,q_90,enc_avif,quality_auto/b243ab_2491b583c7b346c6a6eec543d3b66ec8~mv2.jpeg', description: 'Personal details and symbols that express faith and remembrance.' },
-  { title: 'Memorial Bench', type: 'Custom', image: 'https://static.wixstatic.com/media/b243ab_e603afca42a54b969308121320f5e68e~mv2.jpeg/v1/fit/w_1790,h_1164,q_90,enc_avif,quality_auto/b243ab_e603afca42a54b969308121320f5e68e~mv2.jpeg', description: 'A place to pause, reflect, and remember.' },
+  { title: 'Classic Upright', type: 'Traditional', image: 'https://images.pexels.com/photos/31734126/pexels-photo-31734126.jpeg', description: 'A timeless profile with room for a meaningful inscription.' },
+  { title: 'Heart Memorial', type: 'Personalized', image: 'https://images.pexels.com/photos/19030227/pexels-photo-19030227.jpeg', description: 'A graceful shape created to reflect a life and a lasting bond.' },
+  { title: 'Family Monument', type: 'Companion', image: 'https://images.pexels.com/photos/34196556/pexels-photo-34196556.jpeg', description: 'Thoughtful space for two or more family members.' },
+  { title: 'Garden Marker', type: 'Marker', image: 'https://images.pexels.com/photos/19041328/pexels-photo-19041328.jpeg', description: 'Understated markers designed to sit naturally in their setting.' },
+  { title: 'Custom Cross', type: 'Religious', image: 'https://images.pexels.com/photos/16639461/pexels-photo-16639461.jpeg', description: 'Personal details and symbols that express faith and remembrance.' },
+  { title: 'Memorial Bench', type: 'Custom', image: 'https://images.pexels.com/photos/35485860/pexels-photo-35485860.jpeg', description: 'A place to pause, reflect, and remember.' },
 ];
 
 export const services = [

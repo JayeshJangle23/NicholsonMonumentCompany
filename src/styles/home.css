@@ -167,7 +167,7 @@
 }
 
 .home-page .hero-content h1 {
-  font-size: clamp(42px, 6vw, 76px);
+  font-size: clamp(50px, 6vw, 76px);
   font-weight: 400;
   line-height: 1.04;
   letter-spacing: -2px;
@@ -1530,6 +1530,7 @@ padding: 8px 25px;
 .home-page .hero-image-frame img {
   width: 100%;
   height: 100%;
+  top : 40%;
   object-fit: cover;
   object-position: center;
 }
@@ -2285,4 +2286,506 @@ padding: 8px 25px;
 
 .home-page .process-item p {
   font-size: 14px;
+}
+
+
+/* ==========================================
+   PREMIUM SPLIT HERO DESIGN
+========================================== */
+
+.home-page {
+  --home-bg: #f8f6f1;
+  --home-cream: #f0ede6;
+  --home-ink: #3b171b;
+  --home-green: #47171c;
+  --home-gold: #a78a60;
+  --home-muted: #746a65;
+}
+
+/* Main hero */
+
+.home-page .home-hero {
+  position: relative;
+  width: 100%;
+  min-height: 410px;
+  padding: 55px 7%;
+
+  display: grid;
+  grid-template-columns: 1fr 0.95fr;
+  align-items: center;
+
+  gap: 55px;
+
+  background: var(--home-bg);
+  color: var(--home-ink);
+
+  overflow: hidden;
+}
+
+/* Remove old background effects */
+
+.home-page .hero-overlay {
+  display: none;
+}
+
+.home-page .hero-bottom-note {
+  display: none;
+}
+
+.home-page .hero-image-note {
+  display: none;
+}
+
+/* Left content */
+
+.home-page .hero-content {
+  position: relative;
+  z-index: 2;
+
+  width: 100%;
+  max-width: 570px;
+
+  padding: 0;
+  margin: 0;
+
+  color: var(--home-ink);
+}
+
+/* Eyebrow */
+
+.home-page .hero-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  margin-bottom: 25px;
+
+  color: var(--home-gold);
+
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.home-page .hero-eyebrow i {
+  width: 17px;
+  height: 1px;
+  background: var(--home-gold);
+}
+
+/* Heading */
+
+.home-page .hero-content h1 {
+  margin: 0;
+
+  color: var(--home-ink);
+
+  font-family: var(--serif);
+  /* font-family: 'DM Serif Display', Georgia, serif !important; */
+  font-size: clamp(40px, 4vw, 59px);
+  font-weight: 500;
+
+  line-height: 1.23;
+  letter-spacing: -1.9px;
+}
+
+/* Description */
+
+.home-page .hero-intro {
+  max-width: 450px;
+
+  margin: 20px 0 0;
+
+  color: var(--home-muted);
+
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.85;
+}
+
+/* Buttons */
+
+.home-page .hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+
+  gap: 12px;
+
+  margin-top: 25px;
+}
+
+.home-page .home-primary-btn {
+  min-height: 43px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+
+  margin: 0;
+  padding: 0 18px;
+
+  border: 1px solid var(--home-green);
+  border-radius: 10px;
+
+  background: var(--home-green);
+  color: white;
+
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 600;
+
+  text-decoration: none;
+  letter-spacing: 0.02em;
+
+  transition: all 0.3s ease;
+}
+
+.home-page .home-primary-btn:hover {
+  background: transparent;
+  color: var(--home-green);
+  transform: translateY(-2px);
+}
+
+.home-page .hero-secondary-btn {
+  min-height: 43px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 0 17px;
+
+  background: #eeece7;
+  color: var(--home-ink);
+
+  font-family: var(--sans);
+  font-size: 13px;
+
+  text-decoration: none;
+
+  transition: 0.3s ease;
+}
+
+.home-page .hero-secondary-btn:hover {
+  background: #e3ded3;
+}
+
+/* Facts / badges */
+
+.home-page .hero-facts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+
+  gap: 8px;
+
+  margin-top: 25px;
+  padding: 0;
+
+  border: 0;
+}
+
+.home-page .hero-facts span {
+  padding: 6px 10px;
+
+  border: 1px solid rgba(59, 23, 27, 0.12);
+  border-radius: 20px;
+
+  background: #f2efe9;
+
+  color: var(--home-muted);
+
+  font-family: var(--sans);
+  font-size: 11px;
+  letter-spacing: 0;
+}
+
+/* Right image */
+
+.home-page .hero-image-frame {
+  position: relative;
+
+  width: 100%;
+  height: clamp(310px, 43vw, 440px);
+
+  overflow: hidden;
+
+  border: 2px solid white;
+
+  border-radius: 125px 125px 9px 9px;
+
+  background: #ddd8cd;
+
+  box-shadow:
+    0 12px 35px rgba(35, 27, 21, 0.12),
+    0 0 0 1px rgba(59, 23, 27, 0.08);
+
+  z-index: 1;
+}
+
+.home-page .hero-image-frame img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+
+  transition: transform 0.8s ease;
+}
+
+.home-page .hero-image-frame:hover img {
+  transform: scale(1.035);
+}
+
+/* Information card */
+
+.home-page .hero-image-card {
+  position: absolute;
+
+  left: 4%;
+  right: 4%;
+  bottom: 12px;
+
+  display: flex;
+  align-items: center;
+  gap: 13px;
+
+  padding: 15px;
+
+  background: rgba(250, 248, 243, 0.96);
+
+  border: 1px solid rgba(255, 255, 255, 0.8);
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+
+  backdrop-filter: blur(10px);
+}
+
+.home-page .hero-card-icon {
+  flex-shrink: 0;
+
+  width: 34px;
+  height: 34px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #eee8e1;
+  color: var(--home-gold);
+
+  border-radius: 5px;
+
+  font-size: 19px;
+}
+
+.home-page .hero-image-card strong {
+  display: block;
+
+  color: var(--home-ink);
+
+  font-family: var(--serif);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.home-page .hero-image-card p {
+  margin: 3px 0 0;
+
+  color: var(--home-muted);
+
+  font-family: var(--sans);
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 900px) {
+  .home-page .home-hero {
+    grid-template-columns: 1fr 0.9fr;
+    gap: 28px;
+    padding: 45px 5%;
+  }
+
+  .home-page .hero-content h1 {
+    font-size: clamp(32px, 4.2vw, 43px);
+  }
+
+  .home-page .hero-image-frame {
+    height: 350px;
+    border-radius: 95px 95px 8px 8px;
+  }
+
+  .home-page .hero-actions {
+    gap: 8px;
+  }
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 650px) {
+  .home-page .home-hero {
+    min-height: auto;
+
+    grid-template-columns: 1fr;
+
+    gap: 35px;
+
+    padding: 55px 22px 45px;
+  }
+
+  .home-page .hero-content {
+    max-width: 100%;
+  }
+
+  .home-page .hero-eyebrow {
+    font-size: 9px;
+    margin-bottom: 18px;
+  }
+
+  .home-page .hero-content h1 {
+    font-size: clamp(36px, 9vw, 46px);
+    line-height: 1.12;
+    letter-spacing: -1px;
+  }
+
+  .home-page .hero-intro {
+    font-size: 13px;
+    margin-top: 15px;
+  }
+
+  .home-page .hero-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .home-page .home-primary-btn,
+  .home-page .hero-secondary-btn {
+    width: 100%;
+    min-height: 47px;
+  }
+
+  .home-page .hero-facts {
+    gap: 7px;
+    margin-top: 20px;
+  }
+
+  .home-page .hero-facts span {
+    font-size: 8px;
+  }
+
+  .home-page .hero-image-frame {
+    width: 100%;
+    height: 390px;
+
+    border-radius: 100px 100px 8px 8px;
+  }
+
+  .home-page .hero-image-card {
+    left: 10px;
+    right: 10px;
+    bottom: 10px;
+    padding: 12px;
+  }
+
+  .home-page .hero-image-card strong {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 375px) {
+  .home-page .home-hero {
+    padding: 42px 17px;
+  }
+
+  .home-page .hero-content h1 {
+    font-size: 34px;
+  }
+
+  .home-page .hero-image-frame {
+    height: 320px;
+  }
+}
+
+/* Company seal stamp */
+
+.home-page .hero-company-seal {
+  position: absolute;
+  z-index: 4;
+
+  right: 7%;
+  bottom: 75px;
+
+  width: 150px;
+  height: 150px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: transparent;
+
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.18);
+
+  padding: 10px;
+
+  transform: rotate(-10deg);
+}
+
+.home-page .hero-company-seal img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+  border-radius: 50%;
+}
+
+/* Mobile */
+@media (max-width: 650px) {
+  .home-page .hero-company-seal {
+    width: 85px;
+    height: 85px;
+
+    right: 20px;
+    top: 25px;
+    bottom: auto;
+  }
+}
+
+.home-page .hero-company-seal {
+  position: absolute;
+  z-index: 4;
+  right: 7%;
+  bottom: 75px;
+
+  width: 170px;
+  height: 170px;
+
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  padding: 0;
+
+  transform: rotate(-10deg);
+}
+
+.home-page .hero-company-seal img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+
+  background: transparent;
+  border-radius: 0;
 }

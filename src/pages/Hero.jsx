@@ -19,7 +19,7 @@ const portfolioFilters = [
   "Religious",
   "Custom",
 ];
-
+import companySeal from "../styles/image.png";
 const process = [
   {
     number: "01",
@@ -60,7 +60,10 @@ export default function Hero() {
 
   useEffect(() => {
     const root = homeRef.current;
-    if (!root || window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    if (
+      !root ||
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    ) {
       return undefined;
     }
 
@@ -94,7 +97,7 @@ export default function Hero() {
 
   return (
     <div className="home-page" ref={homeRef}>
-      <section className="home-hero">
+      {/* <section className="home-hero">
         <div className="hero-overlay" />
         <div className="hero-image-frame">
           <img
@@ -139,6 +142,69 @@ export default function Hero() {
         </div>
         <div className="hero-bottom-note">
           <span>CLINTON · HOBART · HENNESSEY, OKLAHOMA</span>
+        </div>
+      </section> */}
+
+      <section className="home-hero">
+        <div className="hero-content">
+          <span className="hero-eyebrow">
+            <i />
+            OUR FAMILY SERVING YOURS SINCE 1956
+          </span>
+
+          <h1>
+            Enduring Tributes Crafted
+            <br />
+            in Quiet Dignity
+          </h1>
+
+          <p className="hero-intro">
+            For nearly seven decades, Nicholson Monument Company has guided
+            families through meaningful memorial decisions with patience,
+            transparency, and timeless stone craftsmanship.
+          </p>
+
+          <div className="hero-actions">
+            <Link to="/contact" className="home-primary-btn">
+              Schedule a Private Consultation
+              <span>↗</span>
+            </Link>
+
+            <Link to="/design" className="hero-secondary-btn">
+              Explore Monument Gallery
+            </Link>
+          </div>
+
+          <div className="hero-facts">
+            <span>◉ Founded 1956</span>
+            <span>♧ Certified Hart & Jet Granite</span>
+            <span>✓ Master Hand-Carving</span>
+          </div>
+        </div>
+
+        <div className="hero-company-seal">
+          <img src={companySeal} alt="Nicholson Monument Company seal" />
+        </div>
+
+        <div className="hero-image-frame">
+          <img
+            src="https://images.pexels.com/photos/16639466/pexels-photo-16639466.jpeg"
+            alt="A granite memorial in a peaceful garden"
+            loading="eager"
+          />
+
+          <div className="hero-image-card">
+            <div className="hero-card-icon">✧</div>
+
+            <div>
+              <strong>Three Generations of Craftsmanship & Compassion</strong>
+
+              <p>
+                Personalized granite memorials handcrafted to stand for
+                eternity.
+              </p>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -227,7 +293,11 @@ export default function Hero() {
               key={item.title}
             >
               <div className="portfolio-image">
-                <img src={item.image} alt={`${item.title} memorial`} loading="lazy" />
+                <img
+                  src={item.image}
+                  alt={`${item.title} memorial`}
+                  loading="lazy"
+                />
                 <span className="portfolio-index">
                   {String(index + 1).padStart(2, "0")}
                 </span>
